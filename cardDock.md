@@ -1,5 +1,8 @@
 ## Card Dock
 
+allows to connect an external Card to any machine in the Network
+
+
 ![](https://i.imgur.com/GLRbKsQ.png)
 
 Recipe
@@ -11,7 +14,6 @@ Recipe
 * 1x PCB
 * 1x Cable
 
-allows to connect an external Card to any machine in the Network
 
 
 ### Methods
