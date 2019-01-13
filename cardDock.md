@@ -29,4 +29,4 @@ unbinds the component in the dock, this can only be used by the machine the comp
 
 `getComponent()`
 
-returns the address, type of component in the dock and the address, machine its bound to
+returns the address/type of component in the dock and the address/machine its bound to
