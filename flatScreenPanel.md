@@ -10,6 +10,10 @@ Recipe
 ### Methods
 `component.screen.setDepth(int:depth [, String:side)`
 
+sets the side depth (all if no side is provided as argument)
+
+valid sides: `top`, `left`, `right`, `bottom`, `all`
+
 
 `component.screen.setOpaque([boolean:opaque])`
 
