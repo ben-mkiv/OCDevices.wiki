@@ -12,7 +12,9 @@ Recipe
 
 sets the side depth (all if no side is provided as argument)
 
-valid sides: `top`, `left`, `right`, `bottom`, `all`
+depth can be any value from 0 - 32
+
+valid sides are `top`, `left`, `right`, `bottom`, `all`
 
 
 `component.screen.setOpaque([boolean:opaque])`
