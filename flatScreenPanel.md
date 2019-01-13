@@ -13,3 +13,4 @@ Recipe
 
 `component.screen.setOpaque([boolean:opaque])`
 
+sets screen to transparent if argument is `false` or opaque for `true` or no argument
