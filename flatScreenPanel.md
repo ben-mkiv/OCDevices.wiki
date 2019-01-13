@@ -2,7 +2,7 @@
 
 acts like Tier 3 Screen (Resolution/Color Depth/Multiblock support and can be dyed)
 
-Note: Touchscreen Support might be inaccurate at this point, but will probably be fixed in later releases
+_Note: Touchscreen Support might be inaccurate at this point, but will probably be fixed in later releases_
 
 ![](https://i.imgur.com/3F73Fcm.png)
 
