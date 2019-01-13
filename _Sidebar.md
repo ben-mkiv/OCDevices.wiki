@@ -1,2 +1,2 @@
-(Card Dock)[cardDock]
-(Flat Screen Panel)[flatScreenPanel]
+[Card Dock](cardDock)
+[Flat Screen Panel](flatScreenPanel)
