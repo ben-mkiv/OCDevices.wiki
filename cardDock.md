@@ -2,6 +2,15 @@
 
 ![](https://i.imgur.com/GLRbKsQ.png)
 
+Recipe
+* 2x Iron
+* 2x Microchip Tier2
+* 1x Microchip Tier1
+* 1x Component Bus Tier1
+* 1x Card Container Tier3
+* 1x PCB
+* 1x Cable
+
 allows to connect an external Card to any machine in the Network
 
 
