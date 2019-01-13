@@ -1,4 +1,6 @@
-## Card Dock
+## FlatScreen Panel
+
+acts like Tier 3 Screen (Resolution/Color Depth/Multiblock support and can be dyed)
 
 ![](https://i.imgur.com/3F73Fcm.png)
 
