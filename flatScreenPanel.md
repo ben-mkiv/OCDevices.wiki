@@ -21,6 +21,6 @@ depth can be any value from 0 - 32
 valid sides are `top`, `left`, `right`, `bottom`, `all`
 
 
-`component.screen.setOpaque([boolean:opaque])`
+`component.screen.setOpacity([boolean:opaque])` or `component.screen.setOpacity([integer:opacity])`
 
-sets screen to transparent if argument is `false` or opaque for `true` or no argument
+sets screen to transparent if argument is `false` or opaque for `true` or no argument, also accepts int values from 0-100 to set a screen tint
