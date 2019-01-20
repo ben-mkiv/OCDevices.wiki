@@ -1,5 +1,7 @@
 ## Cases
 
+all cases can be colored by ricktclicking them with Dye
+
 ### Case Workstation
 ![](https://i.imgur.com/r2mOO5O.png)
 * 4x Lapis Lazuli Block
