@@ -1,5 +1,13 @@
 ## Cases
 
+### Case Workstation
+![](https://i.imgur.com/r2mOO5O.png)
+* 4x Lapis Lazuli Block
+* 4x Quartz Block
+* 1x Case Tier 3
+
+![](https://i.imgur.com/z9kWcs3.png)
+
 ### Case Slim-OC
 ![](https://i.imgur.com/8fyUdPa.png)
 * 8x Iron Ingot
