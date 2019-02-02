@@ -40,6 +40,9 @@ returns the internal databases name and address
 
 tries to break down the current item into its recipe and stores it in the recipe database (which you added in the GUI before!)
 
+`getRecipeFromItem(String:itemName[, Integer:stackMeta[, String:stackNBT]])`
+
+same as above, but wont need an item in the internal slot, however this method is only available if enabled in the mod config
 
 
 `loadRecipeFromDatabase(Integer:slot, [Integer:recipeIndex)`
