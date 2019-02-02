@@ -1,5 +1,7 @@
 # Recipe Dictionary
 
+with the power of a disassembler, a database and a texture picker its now possible to extract recipes out of items, however they will be damaged or even destroyed in this process
+
 ![](https://i.imgur.com/2AV1d8x.png)
 
 Recipe:
@@ -16,4 +18,44 @@ Recipe:
 * middle slot => holds Items which can be scanned for their recipe with `getRecipeFromItem()` 
 * bottom right slot => holds a database upgrade which stores the recipes _(note: the stackdata gets modified so you cant set an item in the database gui and just use the recipe, also it would probably make problems when used for other use cases, so clear the database with sneak + rightclick if you dont want use it for something else)_
 
+### technical notes
+the dictionary hosts 2 internal databases, which connect as managed_database to your network
+
+`output` => contains the current loaded recipe output
+
+`ingredients` =>  holds a list of all possible items for the current loaded recipe
+
+
 ## methods
+
+`getDatabase([Integer:databaseIndex])`
+
+`getDatabase([String:databaseName])`
+
+returns the internal databases name and address
+
+
+
+`getRecipeFromItem()`
+
+tries to break down the current item into its recipe and stores it in the recipe database (which you added in the GUI before!)
+
+
+
+`loadRecipeFromDatabase(Integer:slot, [Integer:recipeIndex)`
+
+loads a known recipe from the specified slot in the recipe database to the internal databases, recipeIndex is a optional parameter to use a alternative recipe (if more than one exists for the output item)
+
+
+## Database Layout
+
+### output database
+only holds one stack, which is the current recipe output
+
+### ingredients database
+each column represents one slot of the current recipe, while every additional row has alternative material inputs
+
+if these images wont help, well then go play fortnite
+
+![](https://i.imgur.com/gUez8lV.png)
+![](https://i.imgur.com/UYwYeTR.png)
