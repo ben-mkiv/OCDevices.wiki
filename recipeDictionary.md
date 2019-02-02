@@ -16,7 +16,7 @@ Recipe:
 ![](https://i.imgur.com/sMcxEZK.png)
 
 * middle slot => holds Items which can be scanned for their recipe with `getRecipeFromItem()` 
-* bottom right slot => holds a database upgrade which stores the recipes _(note: the stackdata gets modified so you cant set an item in the database gui and just use the recipe, also it would probably make problems when used for other use cases, so clear the database with sneak + rightclick if you dont want use it for something else)_
+* bottom right slot => holds a database upgrade which stores the recipes _(note: the stackdata gets modified so you cant set an item in the database gui and just use the recipe, also it would probably make trouble when used for other use cases, so clear the database with sneak + rightclick if you want to use it for something else)_
 
 ### technical notes
 the dictionary hosts 2 internal databases, which connect as managed_database to your network, and can be used to configure AE2 devices for example
