@@ -56,6 +56,7 @@ only holds one stack, which is the current recipe output
 each column represents one slot of the current recipe, while every additional row has alternative material inputs
 
 if these images wont help, well then go play fortnite
+_(the example below is for minecraft:stick recipe)_
 
 ![](https://i.imgur.com/gUez8lV.png)
 ![](https://i.imgur.com/UYwYeTR.png)
