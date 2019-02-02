@@ -36,11 +36,13 @@ returns the internal databases name and address
 
 
 
-`getRecipeFromItem()`
+`getRecipeFromItem():integer`
 
 tries to break down the current item into its recipe and stores it in the recipe database (which you added in the GUI before!)
 
-`getRecipeFromItem(String:itemName[, Integer:stackMeta[, String:stackNBT]])`
+returns the database slot in which the recipe got stored
+
+`getRecipeFromItem(String:itemName[, Integer:stackMeta[, String:stackNBT]]):integer`
 
 same as above, but wont need an item in the internal slot, however this method is only available if enabled in the mod config
 
