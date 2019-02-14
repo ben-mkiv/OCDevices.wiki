@@ -56,7 +56,7 @@ loadRecipeFromDatabase(Integer:slot, [Integer:recipeIndex)
 only holds one stack, which is the current recipe output
 
 ### ingredients database
-each column represents one slot of the current recipe, while every additional row has alternative recipes, you can specify which recipe to load by specifying the recipeIndex parameter for `loadRecipeFromDatabase()`
+each column represents one slot of the current recipe, while every additional row has alternative material inputs
 
 if these images wont help, well then go play fortnite
 _(the example below is for minecraft:stick recipe)_
