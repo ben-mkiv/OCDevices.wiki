@@ -62,4 +62,4 @@ if these images wont help, well then go play fortnite
 _(the example below is for minecraft:stick recipe)_
 
 ![](https://i.imgur.com/gUez8lV.png)
-![](https://i.imgur.com/UYwYeTR.png)
+![](https://i.imgur.com/BMLQ8I9.png)
