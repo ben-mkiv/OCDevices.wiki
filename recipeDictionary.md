@@ -1,6 +1,6 @@
 # Recipe Dictionary
 
-with the power of a disassembler, a database and a texture picker its now possible to extract recipes out of items, however they will be damaged or even destroyed in this process
+with the power of a disassembler, a database and a texture picker its now possible to extract recipes out of items.
 
 ![](https://i.imgur.com/2AV1d8x.png)
 
@@ -27,30 +27,26 @@ the dictionary hosts 2 internal databases, which connect as managed_database to 
 
 
 ## methods
-
-`getDatabase([Integer:databaseIndex])`
-
-`getDatabase([String:databaseName])`
-
-returns the internal databases name and address
-
-
-
-`getRecipeFromItem():integer`
-
-tries to break down the current item into its recipe and stores it in the recipe database (which you added in the GUI before!)
-
-returns the database slot in which the recipe got stored
-
-`getRecipeFromItem(String:itemName[, Integer:stackMeta[, String:stackNBT]]):integer`
-
-same as above, but wont need an item in the internal slot, however this method is only available if enabled in the mod config
-
-
-`loadRecipeFromDatabase(Integer:slot, [Integer:recipeIndex)`
-
-loads a known recipe from the specified slot in the recipe database to the internal databases, recipeIndex is a optional parameter to use a alternative recipe (if more than one exists for the output item)
-
+```lua
+getDatabase([Integer:databaseIndex])
+getDatabase([String:databaseName])
+-- returns the internal databases name and address
+```
+```lua
+getRecipeFromItem():integer
+-- tries to break down the current item into its recipe and stores it in the recipe database
+-- returns the database slot in which the recipe got stored
+```
+```lua
+getRecipeFromItem(String:itemName[, Integer:stackMeta[, String:stackNBT]]):integer
+-- same as above, but wont need an item in the internal slot
+-- this method is only available if enabled in the mod config
+```
+```lua
+loadRecipeFromDatabase(Integer:slot, [Integer:recipeIndex)
+-- loads a known recipe from the specified slot in the recipe database to the internal databases
+-- recipeIndex is a optional parameter to use a alternative recipe (if more than one exists for the output item)
+```
 
 ## Database Layout
 
