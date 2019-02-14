@@ -17,7 +17,8 @@ component.screen.setDepth(int:depth [, String:side)
 -- sets the side depth (all if no side is provided as argument)
 -- valid values for depth [0 - 32]
 -- valid values for side [top, left, right, bottom, all]
-
+```
+```lua
 component.screen.setOpacity([boolean:opaque])
 component.screen.setOpacity([integer:opacity])
 -- sets screen tint
