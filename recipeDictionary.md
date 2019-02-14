@@ -34,7 +34,8 @@ getDatabase([String:databaseName])
 ```
 ```lua
 getRecipeFromItem():integer
--- tries to break down the current item into its recipe and stores it in the recipe database
+-- tries to break down the current item into its recipe
+-- recipe gets stored in the recipe database
 -- returns the database slot in which the recipe got stored
 ```
 ```lua
@@ -44,8 +45,9 @@ getRecipeFromItem(String:itemName[, Integer:stackMeta[, String:stackNBT]]):integ
 ```
 ```lua
 loadRecipeFromDatabase(Integer:slot, [Integer:recipeIndex)
--- loads a known recipe from the specified slot in the recipe database to the internal databases
--- recipeIndex is a optional parameter to use a alternative recipe (if more than one exists for the output item)
+-- loads a known recipe from the specified slot
+-- from the recipe database to the internal databases
+-- recipeIndex is a optional parameter to use a alternative recipe
 ```
 
 ## Database Layout
