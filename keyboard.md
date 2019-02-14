@@ -1,7 +1,7 @@
 # Keyboard
 can be dyed to any color when rightclicked with dye
 
-can be placed in the same blockspace as OCDevices Flatscreens
+can be placed in the same blockspace as [Flatscreen Panels](flatScreenPanel)
 
 ![](https://i.imgur.com/NUWOrpf.png)
 
