@@ -26,5 +26,6 @@ unbindComponent():boolean
 -- this can only be used by the machine the component is bound to
 
 getComponent()
--- returns the address/type of component in the dock and the address/machine its bound to
+-- returns address/type of component in the dock
+-- and the address/machine the component is bound to
 ```
