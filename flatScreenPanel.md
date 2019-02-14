@@ -12,15 +12,14 @@ Recipe
 * 1x Screen Tier 3
 
 ### Methods
-`component.screen.setDepth(int:depth [, String:side)`
+```lua
+component.screen.setDepth(int:depth [, String:side)
+-- sets the side depth (all if no side is provided as argument)
+-- valid values for depth [0 - 32]
+-- valid values for side [top, left, right, bottom, all]
 
-sets the side depth (all if no side is provided as argument)
-
-depth can be any value from 0 - 32
-
-valid sides are `top`, `left`, `right`, `bottom`, `all`
-
-
-`component.screen.setOpacity([boolean:opaque])` or `component.screen.setOpacity([integer:opacity])`
-
-sets screen to transparent if argument is `false` or opaque for `true` or no argument, also accepts int values from 0-100 to set a screen tint
+component.screen.setOpacity([boolean:opaque])
+component.screen.setOpacity([integer:opacity])
+-- sets screen tint
+-- valid values [0 - 100] or [true/false]
+```
