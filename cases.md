@@ -31,3 +31,7 @@ all cases can be colored by ricktclicking them with Dye
 * 1x Case Tier 3
 
 ![](https://i.imgur.com/rdnM2jn.png)
+
+
+
+IBM is a registered trademark (guess everyone using this mod is aware of that, but if you didnt go to IBM.com and educate yourself -.-)
