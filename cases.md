@@ -1,6 +1,8 @@
 ## Cases
 
-all cases can be colored by ricktclicking them with Dye
+all cases can be colored by ricktclicking them with dye
+
+cases only accept connections from top/back/bottom, except for the 5150 which accepts from left/right/back/bottom
 
 ### Case Workstation
 ![](https://i.imgur.com/r2mOO5O.png)
