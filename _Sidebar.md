@@ -6,3 +6,7 @@
 * [Keyboard](keyboard)
 * [Recipe Dictionary](recipeDictionary)
 * [Şerver Rack](serverRack)
+
+### Items
+* [Tier Upgrades](upgradeItems#tier)
+* [BlastResistance Upgrade](upgradeItems#blastresistance)
