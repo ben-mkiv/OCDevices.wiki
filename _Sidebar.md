@@ -4,6 +4,7 @@
 * [Cases](cases)
 * [Flat Screen Panel](flatScreenPanel)
 * [Keyboard](keyboard)
+* [Matrix](matrix)
 * [Recipe Dictionary](recipeDictionary)
 * [Şerver Rack](serverRack)
 
