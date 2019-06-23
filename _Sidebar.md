@@ -8,5 +8,5 @@
 * [Şerver Rack](serverRack)
 
 ### Items
-* [Tier Upgrades](upgradeItems#tier)
-* [BlastResistance Upgrade](upgradeItems#blastresistance)
+* [Tier Upgrades](upgradeItems#tier-upgrades)
+* [BlastResistance Upgrade](upgradeItems#blastresistance-upgrade)
