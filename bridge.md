@@ -2,4 +2,4 @@
 
 allows to connect components/network segments over large distances/interdimensional
 
-requires a pair of linked cards in each container
+requires a linked network card in each container
