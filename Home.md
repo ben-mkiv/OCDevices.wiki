@@ -10,6 +10,7 @@ pre build including new features can be downloaded [here](https://github.com/ben
 
 ### Blocks
 * [Advanced Redstone I/O](advancedRedstone)
+* [Bridge](bridge)
 * [Card Dock](cardDock)
 * [Cases](cases)
 * [Flat Screen Panel](flatScreenPanel)
