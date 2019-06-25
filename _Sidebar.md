@@ -3,6 +3,7 @@
 * [Bridge](bridge)
 * [Card Dock](cardDock)
 * [Cases](cases)
+* [Database Adapter](databaseAdapter)
 * [Flat Screen Panel](flatScreenPanel)
 * [Keyboard](keyboard)
 * [Matrix](matrix)
