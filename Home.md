@@ -13,6 +13,7 @@ pre build including new features can be downloaded [here](https://github.com/ben
 * [Bridge](bridge)
 * [Card Dock](cardDock)
 * [Cases](cases)
+* [Database Adapter](databaseAdapter)
 * [Flat Screen Panel](flatScreenPanel)
 * [Keyboard](keyboard)
 * [Matrix](matrix)
