@@ -1,5 +1,7 @@
 # Item Bench
 
+![](https://i.imgur.com/DBxakc0.png)
+
 This Feature is WIP and things may change in the future.
 
 The item bench allows to infuse Nanomachines into Armor/Swords and Items that use Forge Energy Capability.
