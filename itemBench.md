@@ -20,3 +20,36 @@ response: current energy / maxEnergy
 ### getName
 response: item name
 
+
+example script for ping
+```lua
+component = require("component")
+modem = component.modem
+event = require("event")
+port = 333
+
+timeout = 20
+replies = {}
+
+function processPingReply(evt, dst, src, port, distance, cmd, name)
+    print(src .. "\t" .. name)
+    table.insert(replies, { src, name })
+    timeout = 20
+end
+
+function pingAll()
+    modem.open(port)
+    event.listen("modem_message", processPingReply)
+
+    modem.broadcast(port, "ping")
+
+    while timeout > 0 do
+        os.sleep(0.05)
+        timeout = timeout - 1
+    end
+
+    event.ignore("modem_message", processPingReply)
+
+    return replies
+end
+```
