@@ -1,6 +1,12 @@
 # Item Bench
 
-![](https://i.imgur.com/DBxakc0.png)
+![](https://i.imgur.com/nhxupyB.png)
+* 2x Piston
+* 2x Iron Ingot
+* 2x Microchip Tier3
+* 1x Chest
+* 1x PCB
+* 1x Cable
 
 This Feature is WIP and things may change in the future.
 
