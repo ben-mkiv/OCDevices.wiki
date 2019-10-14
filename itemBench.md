@@ -1,23 +1,22 @@
 # Item Bench
 
-allows to infuse Nanomachines to Armor/Swords and Items that use Forge Energy Capability.
+This Feature is WIP and things may change in the future.
+
+The item bench allows to infuse Nanomachines into Armor/Swords and Items that use Forge Energy Capability.
 
 Once a infused item is equipped it will broadcast a wireless network message on Port 333
 
 Supported commands are 
-### getDurability
+### `getDurability`
 response: current durability + max durability
 
-### ping
-response: all active items with NanoAnalyzer will respond to this message
-
-### getAmmo
+### `getAmmo`
 response: ammo / clipSize for Techguns2 guns
 
-### getEnergy
+### `getEnergy`
 response: current energy / maxEnergy
 
-### getName
+### `ping` or `getName`
 response: item name
 
 
