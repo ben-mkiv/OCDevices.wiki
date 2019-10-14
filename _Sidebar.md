@@ -5,6 +5,7 @@
 * [Cases](cases)
 * [Database Adapter](databaseAdapter)
 * [Flat Screen Panel](flatScreenPanel)
+* [Item Bench](itemBench)
 * [Keyboard](keyboard)
 * [Matrix](matrix)
 * [Recipe Dictionary](recipeDictionary)
