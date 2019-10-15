@@ -59,4 +59,6 @@ function pingAll()
 
     return replies
 end
+
+pingAll()
 ```
