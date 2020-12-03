@@ -1,6 +1,6 @@
 ## Cases
 
-all cases can be colored by ricktclicking them with dye
+all cases can be colored by right-clicking them with dye
 
 cases only accept connections from top/back/bottom, except for the 5150 which accepts from left/right/back/bottom
 
