@@ -1,7 +1,7 @@
 # Keyboard
 can be dyed to any color when rightclicked with dye
 
-can be placed in the same blockspace as [Flatscreen Panels](flatScreenPanel) or any other MCMultiPart Block
+can be placed in the same blockspace as [Flatscreen Panels](flatScreenPanel) or any other MCMultiPart Block (requires [MCMultiPart](https://www.curseforge.com/minecraft/mc-mods/mcmultipart) mod to be placed within the same block)
 
 ![](https://i.imgur.com/NUWOrpf.png)
 
